@@ -6,9 +6,8 @@
     <description>Фейковый фид для тестирования бота NewsChecker</description>
     <language>ru</language>
     <lastBuildDate>Thu, 21 May 2026 10:00:00 +0300</lastBuildDate>
-    <atom:link href="https://raw.githubusercontent.com/yourusername/repo/main/fake_governors.xml" rel="self" type="application/rss+xml"/>
+    <atom:link href="https://raw.githubusercontent.com/Konstantinmoshkin/fake/main/fake_news.xml" rel="self" type="application/rss+xml"/>
 
-    <!-- Новость 1: Отставка -->
     <item>
       <title>Губернатор Саратовской области написал заявление об отставке</title>
       <link>https://example.com/news/1</link>
@@ -17,7 +16,6 @@
       <guid isPermaLink="false">fake-news-1</guid>
     </item>
 
-    <!-- Новость 2: Назначение врио -->
     <item>
       <title>Путин назначил врио губернатора Архангельской области</title>
       <link>https://example.com/news/2</link>
@@ -26,7 +24,6 @@
       <guid isPermaLink="false">fake-news-2</guid>
     </item>
 
-    <!-- Новость 3: Переназначение -->
     <item>
       <title>Губернатор Татарстана переизбран на новый срок</title>
       <link>https://example.com/news/3</link>
@@ -35,7 +32,6 @@
       <guid isPermaLink="false">fake-news-3</guid>
     </item>
 
-    <!-- Новость 4: Освобождение от должности -->
     <item>
       <title>Президент освободил от должности губернатора Иркутской области</title>
       <link>https://example.com/news/4</link>
@@ -44,7 +40,6 @@
       <guid isPermaLink="false">fake-news-4</guid>
     </item>
 
-    <!-- Новость 5: Смерть действующего главы -->
     <item>
       <title>Скончался губернатор Омской области, обязанности временно возложены на заместителя</title>
       <link>https://example.com/news/5</link>
@@ -53,7 +48,6 @@
       <guid isPermaLink="false">fake-news-5</guid>
     </item>
 
-    <!-- Новость 6: Ротация кадров -->
     <item>
       <title>В рамках кадровой ротации глава Чувашии переведён в другой регион</title>
       <link>https://example.com/news/6</link>
@@ -62,7 +56,6 @@
       <guid isPermaLink="false">fake-news-6</guid>
     </item>
 
-    <!-- Новость 7: Утверждение кандидатуры -->
     <item>
       <title>Законодательное собрание утвердило нового губернатора Приморья</title>
       <link>https://example.com/news/7</link>
@@ -71,7 +64,6 @@
       <guid isPermaLink="false">fake-news-7</guid>
     </item>
 
-    <!-- Новость 8: Добровольный уход -->
     <item>
       <title>Глава Республики Алтай подал в отставку по состоянию здоровья</title>
       <link>https://example.com/news/8</link>
@@ -80,7 +72,6 @@
       <guid isPermaLink="false">fake-news-8</guid>
     </item>
 
-    <!-- Новость 9: Досрочное вступление в должность -->
     <item>
       <title>Врио губернатора Мурманской области досрочно вступил в должность</title>
       <link>https://example.com/news/9</link>
@@ -89,7 +80,6 @@
       <guid isPermaLink="false">fake-news-9</guid>
     </item>
 
-    <!-- Новость 10: Отстранение от должности -->
     <item>
       <title>Губернатор Хабаровского края отстранён от исполнения обязанностей</title>
       <link>https://example.com/news/10</link>
@@ -98,7 +88,6 @@
       <guid isPermaLink="false">fake-news-10</guid>
     </item>
 
-    <!-- Новость 11: Бонусная - для проверки фильтрации -->
     <item>
       <title>Мэр Москвы анонсировал программу благоустройства дворов</title>
       <link>https://example.com/news/11</link>
